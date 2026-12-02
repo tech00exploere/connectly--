@@ -1,4 +1,4 @@
-# Deployment (Render + Vercel)
+# Deployment blueprint(Render + Vercel)
 
 ## Backend (Render Web Service)
 
